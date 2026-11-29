@@ -466,16 +466,16 @@ export const Simbahan: React.FC<SceneProps> = ({ stage, moon }) => {
 /* ── The week ──────────────────────────────────────────────────────────────────────────── */
 
 export type NightId = 'barangay' | 'sanfernando' | 'rooftop' | 'palayan' | 'intramuros' | 'dagat' | 'simbahan';
-export type Night = { id: NightId; day: string; araw: string; name: string; place: string; blurb: string; palette: string[]; Scene: React.FC<SceneProps> };
+export type Night = { id: NightId; araw: string; name: string; palette: string[]; Scene: React.FC<SceneProps> };
 
 export const NIGHTS: Night[] = [
-  { id: 'barangay', day: 'Monday', araw: 'Lunes', name: 'Barangay', place: 'A street like yours', blurb: 'Bahay kubo, sari-sari store, bahay na bato and the parish church', palette: PALETTE, Scene: ({ stage, moon }) => <Street stage={stage} moon={moon} /> },
-  { id: 'sanfernando', day: 'Tuesday', araw: 'Martes', name: 'San Fernando', place: 'Pampanga', blurb: 'The giant lantern capital: lanterns on steel frames, a sorbetes cart, the cathedral dome', palette: ['#c8202a', '#f2a20c', '#1e8a4c', '#2450b8', '#fff4dc', '#7a3ab8'], Scene: SanFernando },
-  { id: 'rooftop', day: 'Wednesday', araw: 'Miyerkules', name: 'Rooftop', place: 'Manila', blurb: 'A water tank, the laundry line, the skyline and the last LRT going home', palette: ['#f4ecd8', '#f06a4a', '#1f9c9a', '#f5c842', '#4a86e8', '#d0408c'], Scene: Rooftop },
-  { id: 'palayan', day: 'Thursday', araw: 'Huwebes', name: 'Palayan', place: 'Albay', blurb: 'Rice paddies under Mayon, a kubo, a sleeping carabao and fireflies', palette: ['#f4ecd8', '#d9b55a', '#4e9a2e', '#b8442a', '#e8d29a', '#8a5a2c'], Scene: Palayan },
-  { id: 'intramuros', day: 'Friday', araw: 'Biyernes', name: 'Intramuros', place: 'Manila', blurb: 'The old walls, a garita, the gate, a kalesa and gas lamps on cobbles', palette: ['#f6ebd0', '#a61e2a', '#d4a030', '#1e6a70', '#2a3e8a', '#c8607a'], Scene: Intramuros },
-  { id: 'dagat', day: 'Saturday', araw: 'Sabado', name: 'Dagat', place: 'A fishing village', blurb: 'Houses on stilts, bangkas with lamps, a lighthouse and the moon on the sea', palette: ['#f4ecd8', '#2fa8b8', '#f2785a', '#e8c060', '#24509a', '#4eb888'], Scene: Dagat },
-  { id: 'simbahan', day: 'Sunday', araw: 'Linggo', name: 'Simbahan', place: 'After Simbang Gabi', blurb: 'The church doors open after dawn mass, bibingka and puto bumbong stalls', palette: ['#f4ecd8', '#7a3a9a', '#e8a83a', '#3e8a3e', '#d8342c', '#b88ad8'], Scene: Simbahan },
+  { id: 'barangay', araw: 'Lunes', name: 'Barangay', palette: PALETTE, Scene: ({ stage, moon }) => <Street stage={stage} moon={moon} /> },
+  { id: 'sanfernando', araw: 'Martes', name: 'San Fernando', palette: ['#c8202a', '#f2a20c', '#1e8a4c', '#2450b8', '#fff4dc', '#7a3ab8'], Scene: SanFernando },
+  { id: 'rooftop', araw: 'Miyerkules', name: 'Rooftop', palette: ['#f4ecd8', '#f06a4a', '#1f9c9a', '#f5c842', '#4a86e8', '#d0408c'], Scene: Rooftop },
+  { id: 'palayan', araw: 'Huwebes', name: 'Palayan', palette: ['#f4ecd8', '#d9b55a', '#4e9a2e', '#b8442a', '#e8d29a', '#8a5a2c'], Scene: Palayan },
+  { id: 'intramuros', araw: 'Biyernes', name: 'Intramuros', palette: ['#f6ebd0', '#a61e2a', '#d4a030', '#1e6a70', '#2a3e8a', '#c8607a'], Scene: Intramuros },
+  { id: 'dagat', araw: 'Sabado', name: 'Dagat', palette: ['#f4ecd8', '#2fa8b8', '#f2785a', '#e8c060', '#24509a', '#4eb888'], Scene: Dagat },
+  { id: 'simbahan', araw: 'Linggo', name: 'Simbahan', palette: ['#f4ecd8', '#7a3a9a', '#e8a83a', '#3e8a3e', '#d8342c', '#b88ad8'], Scene: Simbahan },
 ];
 
 export const night = (id: NightId) => NIGHTS.find((n) => n.id === id) ?? NIGHTS[0];
