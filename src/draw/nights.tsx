@@ -91,19 +91,19 @@ export const SanFernando: React.FC<SceneProps> = ({ stage, moon }) => {
   const lights = stage >= 2;
   return (
     <Frame stage={stage} moon={moon} id="sanfernando" lanterns={[]} carolers={[176, 236]} horizon={690}>
-      {/* The Metropolitan Cathedral of San Fernando: its great dome over a plain facade */}
+      {/* Metropolitan Cathedral of San Fernando: a neoclassical façade framed by twin belfries. */}
       <g fill="#1f1a40">
-        <rect x="226" y="616" width="64" height="30" />
-        <path d="M222 618A36 34 0 0 1 294 618Z" />
-        <rect x="252" y="572" width="12" height="14" />
-        <path d="M250 574A8 8 0 0 1 266 574Z" />
-        <path d="M258 566V558M254 561H262" stroke={INK} strokeWidth="1.6" />
-        <rect x="206" y="646" width="104" height="120" />
-        <path d="M206 646L258 622L310 646Z" />
+        <rect x="218" y="642" width="80" height="124" />
+        <path d="M210 644L258 600L306 644Z" />
+        <rect x="198" y="626" width="24" height="140" />
+        <rect x="294" y="626" width="24" height="140" />
+        <path d="M195 628L210 606L225 628ZM291 628L306 606L321 628Z" />
+        <path d="M258 600V584M253 590H263" stroke={INK} strokeWidth="1.6" />
       </g>
-      <path d="M223 618A35 33 0 0 1 293 618M252 574A6 6 0 0 1 264 574M206 646L258 622L310 646" stroke="#3a3260" strokeWidth="1.5" fill="none" />
-      {[224, 246, 270, 292].map((x) => (
-        <rect key={x} x={x - 3} y="676" width="6" height="12" rx="3" fill={win(lights)} opacity="0.85" />
+      <path d="M210 644L258 600L306 644M210 644H306M198 626H222M294 626H318" stroke="#3a3260" strokeWidth="1.5" fill="none" />
+      <circle cx="258" cy="628" r="8" fill={win(lights)} opacity="0.72" />
+      {[210, 234, 258, 282, 306].map((x) => (
+        <rect key={x} x={x - 3} y={x === 210 || x === 306 ? 650 : 676} width="6" height="12" rx="3" fill={win(lights)} opacity="0.85" />
       ))}
       <path d="M248 766V732A10 10 0 0 1 268 732V766" fill={win(lights)} opacity="0.85" />
 
